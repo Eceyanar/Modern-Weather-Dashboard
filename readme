@@ -1,0 +1,26 @@
+# 🌦️ Modern Weather Dashboard
+
+A sleek, responsive, and real-time weather application built with Vanilla JavaScript and OpenWeatherMap API. This project demonstrates asynchronous programming, dynamic DOM manipulation, and modern UI/UX principles.
+
+## 🚀 Live Demo
+[Link to your live project - e.g., Vercel or GitHub Pages]
+
+## ✨ Features
+- **Real-time Data:** Fetches live weather updates from OpenWeatherMap API.
+- **Dynamic Search:** Search for any city worldwide.
+- **Responsive Design:** Fully optimized for mobile, tablet, and desktop views.
+- **Error Handling:** Graceful alerts for invalid city names or network issues.
+- **Metric System:** Displays temperature in Celsius and wind speed in km/h.
+
+## 🛠️ Tech Stack
+- **Frontend:** HTML5, CSS3 (Flexbox/Grid), JavaScript (ES6+)
+- **API:** [OpenWeatherMap API](https://openweathermap.org/api)
+- **Icons:** FontAwesome
+
+## 📸 Preview
+![App Screenshot](link-to-your-screenshot.png)
+
+## 🔧 Installation & Setup
+1. Clone the repository:
+   ```bash
+   git clone [https://github.com/your-username/weather-app.git](https://github.com/your-username/weather-app.git)
